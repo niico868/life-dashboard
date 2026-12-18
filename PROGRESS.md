@@ -1,5 +1,21 @@
 # Progress
 
+## Session 2c: Remotion added
+
+### What got built
+- **Remotion installed** (`remotion` + `@remotion/cli`, v4.0.550). Remotion makes videos with React code: each frame is a component, and a render exports an MP4. Nothing in the app uses it yet.
+- The production build still passes (`npm run build`).
+
+### What's next
+- Decide what Remotion will make for the dashboard (for example, a weekly recap video). Nothing is built yet.
+
+### Nico to-do
+- Nothing. Remotion docs: https://www.remotion.dev/docs/
+
+### Review when back at the Chromebook
+- Run `npm install` and `npm run build` to confirm the install works on your machine.
+- The new packages are not committed yet.
+
 ## Session 2b (24 Nov 2026): Deploy fixes, pop-ups, "I" voice, dash.neikoli.com
 
 ### What got built
